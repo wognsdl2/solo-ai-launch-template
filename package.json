@@ -1,0 +1,11 @@
+{
+  "name": "solo-ai-launch-template",
+  "version": "1.0.0",
+  "description": "A conversion-focused landing page template for solo AI products and automation services.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/template.test.mjs",
+    "serve": "python -m http.server 8093"
+  },
+  "license": "MIT"
+}
